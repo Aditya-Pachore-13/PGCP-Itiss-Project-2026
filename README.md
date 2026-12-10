@@ -1,5 +1,3 @@
-# PGCP-Itiss-Project-2026
-
 # PGCP-ITISS-Project
 # 🛡️ Network Recon-to-Detection Full-Stack Lab
 > A Python-based cybersecurity project that demonstrates the complete workflow from **network reconnaissance to intrusion detection** in an isolated laboratory environment.
